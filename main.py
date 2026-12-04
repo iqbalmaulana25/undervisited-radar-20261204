@@ -28,7 +28,10 @@ import sys
 
 # Logistic model fitted on the 12 practice snapshots (L2 lambda=0.1,
 # selected by leave-one-case-out over a lambda grid; refit 2026-12-05).
-# Feature order, then weight, feature mean, feature std (standardisation).
+# Each FEATURES row is (feature name, fitted weight, training mean,
+# training std): scores standardise every raw feature as (x - mean) / std
+# before applying its weight, so the weights below are only meaningful
+# together with the mean/std pair on the same row.
 INTERCEPT = -6.607467759044265
 FEATURES = (
     # name,        weight,                mean,                std

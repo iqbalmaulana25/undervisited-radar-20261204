@@ -18,7 +18,8 @@ log-linear growth, spike vs smoothness, favorites share, session length,
 age, distance to 100k visits, and a new-launch term for games with ≤5
 nonzero days. The platform's own drift (median last-week / first-week
 daily visits of the established ≥25k games) identifies the week kind:
-below 0.89 the week is a no-breakout week and the answer is the empty list;
+below 0.89 the week is a no-breakout week and the correct answer is the
+empty list (which scores full points in those weeks);
 a viral week takes 10 picks, a normal week 5, a quiet week 3 — extra picks
 past the expected breakout count only dilute the score.
 
