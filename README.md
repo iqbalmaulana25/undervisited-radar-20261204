@@ -26,15 +26,15 @@ past the expected breakout count only dilute the score.
 
 | case | score | | case | score | | case | score |
 |---|---|---|---|---|---|---|---|
-| ex1 | 1.0000 ✓ | | p05 | 0.5531 ✓ | | p09 | 0.8007 ✓ |
-| p01 | 0.0000 ✗ | | p06 | 0.4996 ✓ | | p10 | 1.0000 ✓ |
+| ex1 | 1.0000 ✓ | | p05 | 0.6992 ✓ | | p09 | 0.8630 ✓ |
+| p01 | 0.0000 ✗ | | p06 | 0.6730 ✓ | | p10 | 1.0000 ✓ |
 | p02 | 0.4693 ✓ | | p07 | 0.6253 ✓ | | p11 | 1.0000 ✓ |
-| p03 | 0.7039 ✓ | | p08 | 0.9364 ✓ | | p12 | 1.0000 ✓ |
-| p04 | 0.7227 ✓ | | | | | | |
+| p03 | 0.7039 ✓ | | p08 | 0.9337 ✓ | | p12 | 1.0000 ✓ |
+| p04 | 0.6992 ✓ | | | | | | |
 
-12/13 cases pass, mean score 0.716. The simple baselines (top last-day
+12/13 cases pass, mean score 0.744. The simple baselines (top last-day
 visits, top total visits) score 0.064 / 0.046 and pass 0/12. Leave-one-case-out
-validation of the same model: mean 0.702, 11/12 practice cases pass.
+validation of the same model: mean 0.695, 11/12 practice cases pass.
 Runtime is ~0.05 s per snapshot (cap 2 s), deterministic — two runs write
 byte-identical output.
 
